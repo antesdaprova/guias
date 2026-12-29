@@ -150,6 +150,11 @@
     }
     footer a:hover, footer a:focus-visible { color: var(--lime); }
     footer .ig { display: inline-block; margin-top: 0.85rem; color: var(--muted); font-weight: 600; }
+    .past { margin-top: 2.4rem; }
+    .past > h2 { font-weight: 900; font-style: italic; font-size: 1.6rem; line-height: 1; margin-bottom: 0.45rem; }
+    .past > p { color: var(--muted); font-size: 1.15rem; margin-bottom: 1.1rem; }
+    .past .kicker { color: var(--muted); }
+    .past .btn-pdf { background: transparent; color: var(--white); border: 1px solid var(--hair); }
   </style>
 </head>
 <body>
@@ -164,33 +169,6 @@
     </header>
     <hr class="rule">
     <main class="list">
-      <article>
-        <p class="kicker">Porto</p>
-        <h2>S. Silvestre do Porto</h2>
-        <p class="when">Domingo, 20 de dezembro, <strong>18:00</strong></p>
-        <div class="actions">
-          <a class="btn btn-pdf" href="d/porto-pdf.html">Guia (PDF)</a>
-          <a class="btn btn-gpx" href="d/porto-gpx.html">Percurso (.gpx)</a>
-        </div>
-      </article>
-      <article>
-        <p class="kicker">Lisboa</p>
-        <h2>S. Silvestre de Lisboa</h2>
-        <p class="when">Sábado, 26 de dezembro, <strong>21:30</strong></p>
-        <div class="actions">
-          <a class="btn btn-pdf" href="d/lisboa-pdf.html">Guia (PDF)</a>
-          <a class="btn btn-gpx" href="d/lisboa-gpx.html">Percurso (.gpx)</a>
-        </div>
-      </article>
-      <article>
-        <p class="kicker">Braga</p>
-        <h2>S. Silvestre de Braga</h2>
-        <p class="when">Domingo, 27 de dezembro, <strong>19:00</strong></p>
-        <div class="actions">
-          <a class="btn btn-pdf" href="d/braga-pdf.html">Guia (PDF)</a>
-          <a class="btn btn-gpx" href="d/braga-gpx.html">Percurso (.gpx)</a>
-        </div>
-      </article>
       <article>
         <p class="kicker">Amadora</p>
         <h2>51.ª S. Silvestre da Amadora</h2>
@@ -228,6 +206,39 @@
         </div>
       </article>
     </main>
+    <section class="past">
+      <h2>Já passaram</h2>
+      <p>Guias da última edição. Para a próxima, confirma a data e o percurso na organização: podem mudar.</p>
+      <div class="list">
+      <article>
+        <p class="kicker">Braga</p>
+        <h2>S. Silvestre de Braga</h2>
+        <p class="when">Domingo, 27 de dezembro de 2026, <strong>19:00</strong></p>
+        <div class="actions">
+          <a class="btn btn-pdf" href="d/braga-pdf.html">Guia (PDF)</a>
+          <a class="btn btn-gpx" href="d/braga-gpx.html">Percurso (.gpx)</a>
+        </div>
+      </article>
+      <article>
+        <p class="kicker">Lisboa</p>
+        <h2>S. Silvestre de Lisboa</h2>
+        <p class="when">Sábado, 26 de dezembro de 2026, <strong>21:30</strong></p>
+        <div class="actions">
+          <a class="btn btn-pdf" href="d/lisboa-pdf.html">Guia (PDF)</a>
+          <a class="btn btn-gpx" href="d/lisboa-gpx.html">Percurso (.gpx)</a>
+        </div>
+      </article>
+      <article>
+        <p class="kicker">Porto</p>
+        <h2>S. Silvestre do Porto</h2>
+        <p class="when">Domingo, 20 de dezembro de 2026, <strong>18:00</strong></p>
+        <div class="actions">
+          <a class="btn btn-pdf" href="d/porto-pdf.html">Guia (PDF)</a>
+          <a class="btn btn-gpx" href="d/porto-gpx.html">Percurso (.gpx)</a>
+        </div>
+      </article>
+      </div>
+    </section>
     <footer>
       <p>Guias independentes, não oficiais. O percurso em .gpx é uma reconstrução aproximada. Confirma sempre no regulamento da organização.</p>
       <a class="ig" href="https://www.instagram.com/antes.daprova/">@antes.daprova</a>
